@@ -1,0 +1,277 @@
+[
+  {
+    "id": 1,
+    "name": "Adidas Predator Elite FG",
+    "brand": "Adidas",
+    "price": 250,
+    "category": "boots",
+    "image": "/images/boots_adidas_predator_1779502117404.png",
+    "description": "engineered for lethal accuracy and control. Fusing classic Predator aesthetics with cutting-edge hybridtouch upper technology and strikeskin grip fins, this boot dominates the pitch.",
+    "specs": {
+      "Sizing": "True to size",
+      "Surface": "Firm Ground (FG)",
+      "Upper": "HybridTouch 2.0 with StrikeSkin elements",
+      "Soleplate": "Controlframe 2.0 high stability"
+    },
+    "sizes": ["US 8", "US 9", "US 10", "US 11", "US 12"],
+    "colors": ["Core Black", "Electric Lime", "Turf Green"],
+    "rating": 4.9,
+    "featured": true,
+    "newArrival": true,
+    "reviews": [
+      { "user": "Marcus V.", "rating": 5, "text": "The grip elements are insane. Curving the ball feels like cheating." },
+      { "user": "Toby S.", "rating": 4, "text": "Extremely responsive soleplate, though a bit snug in the midfoot." }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Nike Mercurial Vapor 15 Elite",
+    "brand": "Nike",
+    "price": 260,
+    "category": "boots",
+    "image": "/images/boots_nike_mercurial_1779502131460.png",
+    "description": "Designed for ultimate speed on firm ground surfaces. Features a 3/4 Zoom Air unit embedded directly in the plate for snappy, springy energy return.",
+    "specs": {
+      "Sizing": "Runs slightly narrow",
+      "Surface": "Firm Ground (FG)",
+      "Upper": "Vaporposite+ with mesh grid",
+      "Soleplate": "Tri-star studs for multi-directional traction"
+    },
+    "sizes": ["US 8", "US 9", "US 10", "US 11"],
+    "colors": ["Volt Yellow", "Pitch Black", "Electric Lime"],
+    "rating": 4.8,
+    "featured": true,
+    "newArrival": false,
+    "reviews": [
+      { "user": "Sarah L.", "rating": 5, "text": "Featherlight. The Zoom Air unit makes a noticeable difference in acceleration." }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Puma Future 7 Ultimate",
+    "brand": "Puma",
+    "price": 230,
+    "category": "boots",
+    "image": "/images/boots_puma_future_1779502164442.png",
+    "description": "Unleash infinite creativity. Featuring a re-engineered FUZIONFIT360 upper with PWRTAPE support, this boot adapts to your foot shape for lockdown fit.",
+    "specs": {
+      "Sizing": "True to size / Wide friendly",
+      "Surface": "Firm Ground / Artificial Ground (FG/AG)",
+      "Upper": "FUZIONFIT360 dual mesh with PWRTAPE",
+      "Soleplate": "Dynamic Motion System"
+    },
+    "sizes": ["US 7", "US 8", "US 9", "US 10", "US 11", "US 12"],
+    "colors": ["Electric Lime", "Mocha Clay", "Pitch Black"],
+    "rating": 4.7,
+    "featured": false,
+    "newArrival": true,
+    "reviews": [
+      { "user": "Kev O.", "rating": 4, "text": "Super comfortable. Best boot for players with wider feet." }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "New Balance Tekela V4+ Elite",
+    "brand": "New Balance",
+    "price": 240,
+    "category": "boots",
+    "image": "/images/boots_nb_tekela_1779502177821.png",
+    "description": "A laceless engineering marvel. Hypoknit upper wraps the foot in ultimate security while providing a clean strike zone for pure ball striking.",
+    "specs": {
+      "Sizing": "True to size",
+      "Surface": "Firm Ground (FG)",
+      "Upper": "Laceless Hypoknit collar and vamp",
+      "Soleplate": "Nylon chassis with TPU studs"
+    },
+    "sizes": ["US 8", "US 9", "US 10", "US 11"],
+    "colors": ["White Chalk", "Electric Lime", "Core Black"],
+    "rating": 4.6,
+    "featured": false,
+    "newArrival": false,
+    "reviews": [
+      { "user": "Dan P.", "rating": 5, "text": "Best laceless boot on the market. Feels secure and natural." }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Real Madrid 2024/25 Home Jersey",
+    "brand": "Adidas",
+    "price": 95,
+    "category": "jerseys",
+    "image": "/images/jersey_real_madrid_1779502534040.png",
+    "description": "The classic white of Los Blancos. Elevated with delicate houndstooth pattern woven into the fabric and premium gold details, representing football royalty.",
+    "specs": {
+      "Fit": "Regular fit",
+      "Material": "100% Recycled Polyester doubleknit",
+      "Technology": "AEROREADY moisture-wicking technology",
+      "Details": "Embroidered Real Madrid crest"
+    },
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": ["Chalk White", "Gold Accent"],
+    "rating": 4.9,
+    "featured": true,
+    "newArrival": true,
+    "reviews": [
+      { "user": "Raul G.", "rating": 5, "text": "Incredible design, gold stripes look beautiful. High-quality fabric." }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Manchester City 24/25 Away Jersey",
+    "brand": "Puma",
+    "price": 90,
+    "category": "jerseys",
+    "image": "/images/jersey_mancity_1779502550902.png",
+    "description": "Sky-blue culture meets modern performance. Constructed with Puma's ULTRAWEAVE structure to shave off weight and keep you dry through 90 minutes.",
+    "specs": {
+      "Fit": "Slim fit",
+      "Material": "100% Recycled Polyester",
+      "Technology": "dryCELL performance sweat control",
+      "Details": "Official Manchester City logo"
+    },
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Sky Blue", "Moonlit Slate"],
+    "rating": 4.8,
+    "featured": false,
+    "newArrival": true,
+    "reviews": [
+      { "user": "Liam N.", "rating": 5, "text": "Super lightweight, breathable. Absolute class." }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Brazil National Team Yellow Jersey",
+    "brand": "Nike",
+    "price": 95,
+    "category": "jerseys",
+    "image": "/images/jersey_brazil_1779502569055.png",
+    "description": "The iconic yellow and green. Featuring intricate graphic weaves representing Brazilian flora and fauna, celebrating the beautiful game's spiritual home.",
+    "specs": {
+      "Fit": "Standard athletic fit",
+      "Material": "100% Polyester",
+      "Technology": "Dri-FIT ADV advanced cooling",
+      "Details": "Embroidered CBF crest"
+    },
+    "sizes": ["S", "M", "L", "XL"],
+    "colors": ["Volt Yellow", "Turf Green"],
+    "rating": 4.9,
+    "featured": true,
+    "newArrival": false,
+    "reviews": [
+      { "user": "Neymar Fan", "rating": 5, "text": "Simply iconic. Wearing it makes you feel like dancing." }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "PSG Special Edition Jersey",
+    "brand": "Nike",
+    "price": 100,
+    "category": "jerseys",
+    "image": "/images/jersey_psg_1779502587292.png",
+    "description": "Parisian streetwear meets football excellence. Fusing dark blue slate tones with a high-contrast brutalist red stripe, this is a style icon on and off the field.",
+    "specs": {
+      "Fit": "Athletic fit",
+      "Material": "100% Recycled Polyester",
+      "Technology": "Dri-FIT sweat dispersion",
+      "Details": "Stylized crest badge"
+    },
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "colors": ["Moonlit Slate", "Electric Red"],
+    "rating": 4.7,
+    "featured": false,
+    "newArrival": false,
+    "reviews": [
+      { "user": "Julian E.", "rating": 4, "text": "Dope design. Fits a bit slim, so I size up for streetwear look." }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "UEFA Champions League Match Ball",
+    "brand": "Adidas",
+    "price": 160,
+    "category": "balls",
+    "image": "/images/ball_ucl_1779502603655.png",
+    "description": "The ultimate prize. The official match ball of the Champions League group stage. Seamless thermally bonded surface engineered for flight predictability.",
+    "specs": {
+      "Size": "Size 5 (Official Match Ball)",
+      "Material": "100% Polyurethane cover",
+      "Construction": "Thermally bonded seamless panels",
+      "Certification": "FIFA Quality Pro certified"
+    },
+    "sizes": ["Size 5"],
+    "colors": ["Chalk White", "Electric Blue", "Electric Lime"],
+    "rating": 5.0,
+    "featured": true,
+    "newArrival": true,
+    "reviews": [
+      { "user": "Coach Frank", "rating": 5, "text": "Best ball in the world. Flies straight, holds air perfectly." }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Nike Premier League Pitch Ball",
+    "brand": "Nike",
+    "price": 40,
+    "category": "balls",
+    "image": "/images/ball_pl_1779502620541.png",
+    "description": "High-contrast visuals meet everyday durability. Features Aerowsculpt grooves to reduce drag, keeping your shots locked onto the top corner.",
+    "specs": {
+      "Size": "Size 5",
+      "Material": "60% Rubber, 15% Polyurethane, 13% Polyester",
+      "Construction": "Machine-stitched 12-panel design",
+      "Features": "High-visibility graphics"
+    },
+    "sizes": ["Size 5", "Size 4"],
+    "colors": ["Electric Lime", "Pitch Black"],
+    "rating": 4.5,
+    "featured": false,
+    "newArrival": false,
+    "reviews": [
+      { "user": "Liam K.", "rating": 4, "text": "Great training ball. Highly visible on winter pitches." }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Carbon Pro Guard Shin Guards",
+    "brand": "Nike",
+    "price": 50,
+    "category": "accessories",
+    "image": "/images/acc_shinguards_1779502638126.png",
+    "description": "Brutalist armor. Crafted from high-impact carbon fiber shells with thick dual-density EVA foam backing, offering heavy impact protection.",
+    "specs": {
+      "Material": "Carbon Fiber Shell / EVA backing",
+      "Weight": "Ultra-lightweight (45g)",
+      "Sleeve": "Included breathable compression sleeve"
+    },
+    "sizes": ["S", "M", "L"],
+    "colors": ["Core Black", "Chalk White"],
+    "rating": 4.8,
+    "featured": false,
+    "newArrival": true,
+    "reviews": [
+      { "user": "Leo D.", "rating": 5, "text": "You don't even feel them on. Incredibly solid against hard tackles." }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Kickvault Pro Goalkeeper Gloves",
+    "brand": "Puma",
+    "price": 85,
+    "category": "accessories",
+    "image": "/images/acc_gloves_1779502656435.png",
+    "description": "Lock down the vault. 4mm contact latex grip that works in both wet and dry conditions. Hybrid cut combines the best of roll-finger and negative cuts.",
+    "specs": {
+      "Latex": "4mm Elite German Contact Latex",
+      "Cut": "Hybrid Negative/Roll Cut",
+      "Wrist": "Double elastic bandage strap"
+    },
+    "sizes": ["Size 8", "Size 9", "Size 10"],
+    "colors": ["Pitch Black", "Electric Lime"],
+    "rating": 4.9,
+    "featured": true,
+    "newArrival": false,
+    "reviews": [
+      { "user": "Gigi B.", "rating": 5, "text": "Outstanding grip. The latex stickiness out of the box is incredible." }
+    ]
+  }
+]

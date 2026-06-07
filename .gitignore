@@ -1,0 +1,17 @@
+# Dependency directories
+node_modules/
+
+# Secrets and environment configurations
+.env
+.env.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor/System settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
